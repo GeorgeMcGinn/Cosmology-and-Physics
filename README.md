@@ -111,7 +111,7 @@ The following shows the languages used (now and future software) and the version
 > - `M_v` = absolute magnitude (intrinsic brightness)
 > - `d` = distance in parsecs
 > 
-> For more detailed instructions, read: [Star Apparent Magnitude Calculator - QB64 Version](Star%20Apparent%20Magnitude%20Calculator%20-%20QB64-Version.md)
+> For more detailed instructions, read: [Star Apparent Magnitude Calculator - QB64 Version](apparent-magnitude/Star%20Apparent%20Magnitude%20Calculator%20-%20QB64-Version.md)
 > 
 > #### Example Output
 > 
