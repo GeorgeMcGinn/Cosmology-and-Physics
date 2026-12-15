@@ -84,13 +84,11 @@ The following shows the languages used (now and future software) and the version
 > In Star Trek: Enterprise episode "Two Days and Two Nights" (S1E25), Captain Archer points out Earth's Sun (Sol) to an alien companion from the planet Risa, approximately 90 light years away. This project explores whether this scene is scientifically accurate.
 >
 >
-> #### Full Article
+> #### Key Components
 >
-> Read the complete analysis: [Can Archer See The Sun From Risa?](Articles/Can%20Archer%20See%20The%20Sun%20From%20Risa.md)
+> - **apparentMagnitude**: Calculates the apparent magnitude from any distance, whether the star is visible to the naked eye or a telescope required for observation
 >
-> #### What's Included
->
-> This repository contains three implementations of the apparent magnitude calculator:
+> #### Implementation Languages
 >
 > - **Python** (`apparentMagnitude.py`) - Implementation with command-line arguments
 > - **C** (`apparentMagnitude.c`) - High-performance version with full getopt support
@@ -102,7 +100,7 @@ The following shows the languages used (now and future software) and the version
 > - Telescope requirements for observation
 > - Step-by-step calculation breakdown
 >
-> #### The Science
+> #### Scientific Applications
 > 
 > The calculator uses the magnitude-distance formula:
 > ```
@@ -115,7 +113,7 @@ The following shows the languages used (now and future software) and the version
 > 
 > For more detailed instructions, read: [Star Apparent Magnitude Calculator - QB64 Version](Star%20Apparent%20Magnitude%20Calculator%20-%20QB64-Version.md)
 > 
-#### Example Output
+> #### Example Output
 > 
 > ```text
 > --------------------------------------------------------------
