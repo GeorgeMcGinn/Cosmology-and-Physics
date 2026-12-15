@@ -1,5 +1,3 @@
-<img src="https://r2cdn.perplexity.ai/pplx-full-logo-primary-dark%402x.png" class="logo" width="120"/>
-
 # Why doesn't the Enterprise ever hit an asteroid in Star Trek
 
 The Enterprise rarely, if ever, collides with asteroids in Star Trek due to a combination of advanced technology, careful navigation, and narrative conventions:

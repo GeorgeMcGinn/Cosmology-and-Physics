@@ -1,5 +1,3 @@
-<img src="https://r2cdn.perplexity.ai/pplx-full-logo-primary-dark%402x.png" class="logo" width="120"/>
-
 # Can Today’s Tech Prevent Asteroid Collisions Like Star Trek
 
 Current scientific and technological capabilities for avoiding collisions with asteroids and space debris are advancing rapidly, but they remain far behind the fictional systems depicted in Star Trek.
