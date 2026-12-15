@@ -120,7 +120,7 @@ Telescope requirements:
 3. **Telescope needed**: Even small binoculars (50mm) would easily show Sol from Risa
 4. **Star Trek got it right**: The episode accurately depicts Archer using a telescope
 
-## 🔭 Try These Calculations
+## Try These Calculations
 
 - **Proxima Centauri from Earth**: `-d 4.24 -m 15.53` (Our nearest star)
 - **Sirius from Earth**: `-d 8.66 -m 1.42` (Brightest star in our sky)
