@@ -73,4 +73,83 @@ The following shows the languages used (now and future software) and the version
 
 ---
 
+### <u>Star Apparent Magnitude Calculator</u>
+> 
+> **Directory:** [`apparent-magnitude/`](apparent-magnitude/)
+> 
+> Calculate how bright stars appear from different distances, inspired by Star Trek: Enterprise
+>
+> #### Overview
+>
+> In Star Trek: Enterprise episode "Two Days and Two Nights" (S1E25), Captain Archer points out Earth's Sun (Sol) to an alien companion from the planet Risa, approximately 90 light years away. This project explores whether this scene is scientifically accurate.
+>
+>
+> #### Full Article
+>
+> Read the complete analysis: [Can Archer See The Sun From Risa?](Articles/Can%20Archer%20See%20The%20Sun%20From%20Risa.md)
+>
+> #### What's Included
+>
+> This repository contains three implementations of the apparent magnitude calculator:
+>
+> - **Python** (`apparentMagnitude.py`) - Implementation with command-line arguments
+> - **C** (`apparentMagnitude.c`) - High-performance version with full getopt support
+> - **QB64** (`apparentMagnitude.bas`) - BASIC implementation for retro computing enthusiasts
+>
+> All versions calculate:
+> - Apparent magnitude from any distance
+> - Whether the star is visible to the naked eye
+> - Telescope requirements for observation
+> - Step-by-step calculation breakdown
+>
+> #### The Science
+> 
+> The calculator uses the magnitude-distance formula:
+> ```
+> m_v = M_v + 5 × log₁₀(d) - 5
+> ```
+> Where:
+> - `m_v` = apparent magnitude (how bright it appears)
+> - `M_v` = absolute magnitude (intrinsic brightness)
+> - `d` = distance in parsecs
+> 
+> For more detailed instructions, read: [Star Apparent Magnitude Calculator - QB64 Version](Star%20Apparent%20Magnitude%20Calculator%20-%20QB64-Version.md)
+> 
+#### Example Output
+> 
+> ```text
+> --------------------------------------------------------------
+> Calculating apparent magnitude for a star at 90.00 light years
+> --------------------------------------------------------------
+> 1. Convert distance to parsecs: 90.00 × 0.3066 = 27.5940 parsecs
+> 2. Calculate log10(27.5940) = 1.4408
+> 3. Apply formula: m_v = M_v + 5 × log10(d) - 5
+>    m_v = 4.83 + 5 × 1.4408 - 5
+>    m_v = 4.83 + 7.2041 - 5
+>    m_v = 7.0341
+> 
+> Results:
+> - Star's absolute magnitude (M_v): 4.83
+> - Distance: 90.00 light years (27.5940 parsecs)
+> - Apparent magnitude (m_v): 7.0341
+> 
+> Visibility to human eye:
+> ✗ The star would NOT be visible to the naked human eye.
+>   (Human eye can typically see stars with magnitude up to +6.5)
+>   A telescope would be needed to observe this star.
+> 
+> Telescope requirements:
+> • Theoretical minimum aperture: 9.0mm
+> • Practical recommendation: Small telescope or large binoculars (50-60mm)
+> • Examples: Small refractor, maksutov-cassegrain, or large binoculars
+> ```
+>
+> 
+> *"Space: the final frontier..." - Calculate your own stellar journeys!* 🖖
+> 
+> **Requirements**: GCC, Python 3.6+, QB64, basic mathematical libraries  
+> **License**: MIT License
+
+---
+
 *Subdirectory sections will be added below as new tools are developed.*

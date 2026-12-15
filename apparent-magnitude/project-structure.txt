@@ -1,0 +1,34 @@
+Apparent-Magnitude/
+│
+├── README.md                             # Main project documentation
+├── LICENSE                               # MIT License
+├── CONTRIBUTING.md                       # Contribution guidelines
+├── .gitignore                            # Git ignore file
+│
+├── Can Archer See The Sun From Risa.md   # Full article/analysis
+│
+├── python/
+│   ├── apparentMagnitude.py              # Python implementation
+│   ├── testCalculations.py               # Test suite
+│   └── starExamples.py                   # Star Magnitude Examples
+
+│
+├── c/
+│   ├── apparentMagnitude.c               # C implementation
+│   ├── testCalculations.c                # Test suite
+│   ├── starExamples.c                    # Star Magnitude Examples
+│   ├── Makefile                          # Build configuration
+│   └── README.md                         # C-specific documentation
+│
+├── qb64/
+│   ├── apparentMagnitude.bas             # Main QB64 version
+│   ├── apparentMagnitudeSimple.bas       # Simplified version
+│   ├── testCalculations.bas              # Test suite
+│   ├── starExamples.bas                  # Star Magnitude Examples
+│   ├── exampleUsage.bas                  # Example calculations
+│   ├── compile_and_run.bat               # Windows build script
+│   ├── compile_and_run.sh                # Linux/Mac build script
+│   └── README_QB64.md                    # QB64-specific documentation
+│
+└── examples/
+    └── star_distances.csv                # Example star data file
