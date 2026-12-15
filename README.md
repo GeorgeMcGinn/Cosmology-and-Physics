@@ -59,7 +59,7 @@ The following shows the languages used (now and future software) and the version
 > 
 > - **C**: High-performance native execution with mathematical precision
 > - **Python**: Cross-platform compatibility with scientific libraries
-> - **QB64**: Legacy BASIC implementation for educational environments
+> - **QB64/QB64pe**: Legacy BASIC implementation for educational environments
 > 
 > #### Scientific Applications
 > 
@@ -90,9 +90,9 @@ The following shows the languages used (now and future software) and the version
 >
 > #### Implementation Languages
 >
-> - **Python** (`apparentMagnitude.py`) - Implementation with command-line arguments
-> - **C** (`apparentMagnitude.c`) - High-performance version with full getopt support
-> - **QB64** (`apparentMagnitude.bas`) - BASIC implementation for retro computing enthusiasts
+> - **Python**: Implementation with command-line arguments
+> - **C**: High-performance version with full getopt support
+> - **QB64/QB64pe**: BASIC implementation for retro computing enthusiasts
 >
 > All versions calculate:
 > - Apparent magnitude from any distance
